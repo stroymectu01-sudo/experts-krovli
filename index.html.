@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Эксперты кровли — кровельные работы под ключ</title>
+<meta name="description" content="Кровельные и строительные работы. Более 25 лет опыта. Московская и соседние области.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#202b36;background:#f5f6f7}
+header{background:#172b3b;color:white;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:23px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{padding:100px 8%;background:linear-gradient(120deg,#172b3b,#35566b);color:white}
+.hero h1{font-size:46px;max-width:750px;margin:0 0 20px}
+.hero p{font-size:19px;line-height:1.6;max-width:650px;color:#e0e8ed}
+.btn{display:inline-block;background:#d89b42;color:#172b3b;padding:16px 25px;border-radius:5px;text-decoration:none;font-weight:bold;margin-top:18px}
+section{padding:65px 8%}
+h2{font-size:32px;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:27px;border-radius:9px;box-shadow:0 5px 20px #0000000c}
+.card h3{color:#243f52}
+.card p{line-height:1.6;color:#59636c}
+.about{background:white;line-height:1.8}
+.regions{background:#e9eef1}
+.contact{background:#172b3b;color:white;text-align:center}
+.contact p{line-height:1.8}
+footer{text-align:center;padding:22px;color:#68737b;font-size:13px}
+@media(max-width:600px){.hero{padding:65px 7%}.hero h1{font-size:34px}nav a{margin:0 10px 0 0}section{padding:45px 7%}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ЭКСПЕРТЫ КРОВЛИ</div>
+<nav>
+<a href="#services">Услуги</a>
+<a href="#about">О компании</a>
+<a href="#contacts">Контакты</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Надёжная кровля начинается с профессионалов</h1>
+<p>Кровельные и строительные работы под ключ. Более 25 лет опыта. Качество, надёжность и ответственность на каждом объекте.</p>
+<a class="btn" href="#contacts">Обсудить ваш проект</a>
+</div>
+
+<section id="services">
+<h2>Наши услуги</h2>
+<div class="grid">
+<div class="card"><h3>Монтаж кровли</h3><p>Устройство новых крыш и кровельных покрытий любой сложности.</p></div>
+<div class="card"><h3>Ремонт крыш</h3><p>Поиск повреждений, устранение протечек и восстановление кровли.</p></div>
+<div class="card"><h3>Утепление</h3><p>Теплоизоляция крыш и комплексные работы по защите дома.</p></div>
+<div class="card"><h3>Гидроизоляция</h3><p>Защита конструкций от влаги и атмосферных воздействий.</p></div>
+<div class="card"><h3>Реконструкция</h3><p>Обновление и переустройство существующих кровель.</p></div>
+<div class="card"><h3>Водосточные системы</h3><p>Монтаж и замена водостоков и сопутствующих элементов.</p></div>
+</div>
+</section>
+
+<section class="about" id="about">
+<h2>О компании</h2>
+<p>Эксперты кровли — команда специалистов с опытом более 25 лет в строительстве и кровельных работах. Выполняем проекты с ответственным подходом, соблюдением технологий и вниманием к деталям.</p>
+<p>Наша задача — сделать крышу надёжной, долговечной и качественной.</p>
+</section>
+
+<section class="regions">
+<h2>География работы</h2>
+<p>Московская, Калужская, Владимирская, Тверская и Ярославская области.</p>
+</section>
+
+<section class="contact" id="contacts">
+<h2>Обсудим ваш проект?</h2>
+<p>Свяжитесь с нами, чтобы обсудить предстоящие работы и получить консультацию.</p>
+<p>Телефон: добавим ваш номер после согласования.</p>
+</section>
+
+<footer>© 2026 Эксперты кровли. Все права защищены.</footer>
+</body>
+</html>
