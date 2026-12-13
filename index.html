@@ -1,93 +1,232 @@
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Эксперты кровли | Кровельные работы под ключ</title>
-<meta name="description" content="Профессиональные кровельные и строительные работы. Более 25 лет опыта. Московская и соседние области.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Эксперты кровли — кровельные работы</title>
+<meta name="description" content="Монтаж и ремонт кровли, утепление и строительные работы. Московская, Калужская, Владимирская, Тверская и Ярославская области.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;color:#24313b;background:#f5f7f8}
-header{background:#172c3c;color:white;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{font-size:23px;font-weight:bold;letter-spacing:1px}
-nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
-.hero{padding:110px 8%;background:linear-gradient(120deg,#172c3c,#416276);color:white}
-.hero h1{font-size:48px;max-width:760px;line-height:1.15}
-.hero p{font-size:19px;line-height:1.7;max-width:650px;color:#e3eaf0}
-.btn{display:inline-block;background:#dba34c;color:#172c3c;padding:16px 25px;border-radius:6px;text-decoration:none;font-weight:bold;margin:10px 8px 0 0}
-.btn-green{background:#16834a;color:white}
-section{padding:70px 8%}
-h2{font-size:33px;margin-top:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:white;padding:28px;border-radius:10px;box-shadow:0 5px 25px #0000000b}
-.card h3{color:#29485d}
-.card p{line-height:1.7;color:#626d75}
-.about{background:white;line-height:1.9}
-.regions{background:#e8eef1;line-height:1.8}
-.contact{background:#172c3c;color:white;text-align:center}
-.contact p{line-height:1.9}
-.contact a{margin:12px 6px}
-footer{text-align:center;padding:25px;color:#69747c;font-size:13px}
-@media(max-width:600px){
-.hero{padding:65px 7%}
-.hero h1{font-size:35px}
-section{padding:48px 7%}
-nav a{margin:0 10px 0 0}
+body{margin:0;background:#111315;color:#f5f6f7;font-family:Manrope,Arial,sans-serif;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1150px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;background:#111315ed;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff19;z-index:5}
+.nav{height:75px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{font-weight:800;letter-spacing:.5px}
+.brand span{color:#ff7138}
+nav{display:flex;gap:22px;font-size:13px;color:#ddd}
+.btn{display:inline-block;background:#ff7138;color:#171717;padding:13px 20px;border-radius:8px;font-weight:800;font-size:13px}
+.hero{padding:75px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.tag{color:#ff7138;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}
+h1{font-size:clamp(38px,5vw,65px);line-height:1.08;letter-spacing:-2px;margin:18px 0}
+h1 span{color:#ff7138}
+p{color:#b7bdc2}
+.hero img{height:440px;width:100%;object-fit:cover;border-radius:15px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}
+.outline{border:1px solid #777;color:white;padding:12px 19px;border-radius:8px;font-size:13px}
+.stats{display:flex;gap:30px;margin-top:30px;flex-wrap:wrap}
+.stats strong{display:block;font-size:22px}
+.stats small{color:#aaa;font-size:11px}
+section{padding:75px 0}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.2;margin:12px 0 25px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:#1b1f22;border:1px solid #ffffff18;border-radius:12px;padding:24px}
+.card h3{margin:10px 0}
+.card p{font-size:13px;margin:0}
+.num{color:#ff7138;font-size:12px;font-weight:800}
+.about{background:#191d20}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about img{width:100%;height:380px;object-fit:cover;border-radius:14px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px;font-size:13px}
+.check:before{content:"✓ ";color:#ff7138;font-weight:bold}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery figure{margin:0;background:#1b1f22;border-radius:12px;overflow:hidden}
+.gallery img{width:100%;height:220px;object-fit:cover}
+.gallery figcaption{padding:15px;font-size:13px}
+.demo{color:#ffb08d;font-size:10px;display:block;margin-top:5px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.step{padding:20px;background:#1b1f22;border-top:2px solid #ff7138;border-radius:8px}
+.step b{color:#ff7138}
+.step h3{font-size:16px}
+.step p{font-size:12px}
+.regions{background:#191d20}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills span{padding:10px 14px;border:1px solid #ffffff30;border-radius:7px;font-size:13px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+form{background:#1b1f22;padding:25px;border-radius:13px}
+label{display:block;font-size:12px;margin:12px 0 5px}
+input,textarea{width:100%;padding:12px;background:#111315;color:white;border:1px solid #45494c;border-radius:7px}
+textarea{min-height:90px}
+button{border:0;cursor:pointer;width:100%;margin-top:15px}
+footer{padding:25px 0;border-top:1px solid #ffffff20;color:#aaa;font-size:12px}
+@media(max-width:750px){
+nav{display:none}
+.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+.hero{padding:45px 0}
+.hero img{height:280px}
+.services{grid-template-columns:1fr 1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.steps{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+.services,.gallery,.steps{grid-template-columns:1fr}
+section{padding:55px 0}
 }
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">ЭКСПЕРТЫ КРОВЛИ</div>
+<div class="wrap nav">
+<a href="#" class="brand"><span>ЭК</span> ЭКСПЕРТЫ КРОВЛИ</a>
 <nav>
 <a href="#services">Услуги</a>
-<a href="#about">О компании</a>
+<a href="#about">О нас</a>
+<a href="#works">Работы</a>
 <a href="#contacts">Контакты</a>
 </nav>
+<a href="#contacts" class="btn">Оставить заявку</a>
+</div>
 </header>
 
-<div class="hero">
-<h1>Надёжная кровля начинается с профессионалов</h1>
-<p>Кровельные и строительные работы под ключ. Более 25 лет опыта. Качество, надёжность и ответственность на каждом объекте.</p>
-<a class="btn" href="#contacts">Обсудить проект</a>
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<div class="tag">Кровельные и строительные работы</div>
+<h1>Крыша, которой можно <span>доверять</span></h1>
+<p>Монтаж, ремонт и утепление кровли. Помогаем воплотить строительные задачи в жизнь — от консультации до готового результата.</p>
+<div class="actions">
+<a href="#contacts" class="btn">Рассчитать стоимость ↗</a>
+<a href="#services" class="outline">Наши услуги</a>
 </div>
+<div class="stats">
+<div><strong>25+</strong><small>лет опыта*</small></div>
+<div><strong>5</strong><small>областей работы</small></div>
+<div><strong>Под ключ</strong><small>комплексный подход</small></div>
+</div>
+</div>
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" alt="Современный частный дом">
+</div>
+</section>
 
 <section id="services">
-<h2>Наши услуги</h2>
-<div class="grid">
-<div class="card"><h3>Монтаж кровли</h3><p>Устройство новых крыш и кровельных покрытий любой сложности.</p></div>
-<div class="card"><h3>Ремонт крыш</h3><p>Устранение протечек, восстановление и ремонт кровли.</p></div>
-<div class="card"><h3>Утепление</h3><p>Теплоизоляция крыш и защита дома от холода.</p></div>
-<div class="card"><h3>Гидроизоляция</h3><p>Защита конструкций от влаги и осадков.</p></div>
-<div class="card"><h3>Реконструкция</h3><p>Обновление и переустройство существующих крыш.</p></div>
-<div class="card"><h3>Водосточные системы</h3><p>Монтаж и замена водостоков.</p></div>
+<div class="wrap">
+<div class="tag">Наши направления</div>
+<h2>Что мы делаем</h2>
+<div class="services">
+<div class="card"><span class="num">01</span><h3>Монтаж кровли</h3><p>Устройство новой крыши и монтаж кровельного покрытия.</p></div>
+<div class="card"><span class="num">02</span><h3>Ремонт крыши</h3><p>Устранение протечек и восстановление кровельного покрытия.</p></div>
+<div class="card"><span class="num">03</span><h3>Стропильная система</h3><p>Монтаж и ремонт деревянных конструкций крыши.</p></div>
+<div class="card"><span class="num">04</span><h3>Утепление</h3><p>Теплоизоляция, пароизоляция и вентиляция кровли.</p></div>
+<div class="card"><span class="num">05</span><h3>Фасадные работы</h3><p>Наружная отделка и сопутствующие строительные работы.</p></div>
+<div class="card"><span class="num">06</span><h3>Другие работы</h3><p>Обсудим вашу задачу и предложим возможное решение.</p></div>
+</div>
 </div>
 </section>
 
 <section class="about" id="about">
-<h2>О компании</h2>
-<p>Эксперты кровли — профессиональное выполнение кровельных и строительных работ. Более 25 лет опыта в строительстве. Работаем с частными домами и строительными объектами. Ответственный подход, соблюдение технологий и внимание к каждой детали.</p>
+<div class="wrap about-grid">
+<img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1200&q=85" alt="Строительные работы">
+<div>
+<div class="tag">О нашей работе</div>
+<h2>Опыт и ответственность</h2>
+<p>Кровля требует внимательного подхода к каждой детали. Мы уделяем внимание технологии, качеству материалов и понятному взаимодействию с заказчиком.</p>
+<p>*Стаж более 25 лет указан со слов владельца бизнеса. Перед публикацией подтвердите информацию.</p>
+<div class="checks">
+<div class="check">Обсуждаем задачу заранее</div>
+<div class="check">Согласуем смету</div>
+<div class="check">Объясняем этапы</div>
+<div class="check">Остаёмся на связи</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="works">
+<div class="wrap">
+<div class="tag">Портфолио</div>
+<h2>Примеры работ</h2>
+<div class="gallery">
+<figure><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=85" alt="Дом"><figcaption>Кровля частного дома<span class="demo">Демонстрационное фото — заменить реальным объектом</span></figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85" alt="Дом"><figcaption>Загородный дом<span class="demo">Демонстрационное фото</span></figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85" alt="Интерьер"><figcaption>Строительство и отделка<span class="demo">Демонстрационное фото</span></figcaption></figure>
+</div>
+<p style="font-size:11px">Изображения представлены для оформления макета, это не подтверждённые фотографии выполненных нами объектов.</p>
+</div>
+</section>
+
+<section id="steps" class="about">
+<div class="wrap">
+<div class="tag">Порядок работы</div>
+<h2>От заявки до результата</h2>
+<div class="steps">
+<div class="step"><b>01</b><h3>Заявка</h3><p>Вы рассказываете о своей задаче.</p></div>
+<div class="step"><b>02</b><h3>Обсуждение</h3><p>Уточняем детали и адрес объекта.</p></div>
+<div class="step"><b>03</b><h3>Расчёт</h3><p>Согласуем объём и стоимость.</p></div>
+<div class="step"><b>04</b><h3>Работа</h3><p>Приступаем после согласования условий.</p></div>
+</div>
+</div>
 </section>
 
 <section class="regions">
-<h2>Где мы работаем</h2>
-<p>Московская, Калужская, Владимирская, Тверская и Ярославская области.</p>
+<div class="wrap">
+<div class="tag">География</div>
+<h2>Наши регионы</h2>
+<div class="pills">
+<span>Московская область</span>
+<span>Калужская область</span>
+<span>Владимирская область</span>
+<span>Тверская область</span>
+<span>Ярославская область</span>
+</div>
+</div>
 </section>
 
-<section class="contact" id="contacts">
-<h2>Обсудим ваш проект?</h2>
-<p>Позвоните нам или напишите в WhatsApp.</p>
-<p><strong>+7 915 205-34-71</strong></p>
-<a class="btn" href="tel:+79152053471">Позвонить</a>
-<a class="btn btn-green" href="https://wa.me/79152053471" target="_blank" rel="noopener">Написать в WhatsApp</a>
+<section id="contacts">
+<div class="wrap contact-grid">
+<div>
+<div class="tag">Связаться с нами</div>
+<h2>Расскажите о своей задаче</h2>
+<p>Оставьте контакты и кратко опишите работы. Мы обсудим детали и возможные варианты решения.</p>
+</div>
+<form id="leadForm">
+<label for="name">Ваше имя</label>
+<input id="name" name="name" required placeholder="Как к вам обращаться">
+<label for="phone">Телефон</label>
+<input id="phone" name="phone" required type="tel" placeholder="+7">
+<label for="task">Что нужно сделать?</label>
+<textarea id="task" name="task" placeholder="Опишите задачу"></textarea>
+<button class="btn" type="submit">Отправить заявку ↗</button>
+<p id="hint" style="font-size:11px">Форма пока не подключена к WhatsApp.</p>
+</form>
+</div>
 </section>
+</main>
 
 <footer>
-© 2026 Эксперты кровли. Все права защищены.
+<div class="wrap">© <span id="year"></span> Эксперты кровли. Кровельные и строительные работы.</div>
 </footer>
+
+<script>
+const WHATSAPP_NUMBER = "";
+document.getElementById("year").textContent = new Date().getFullYear();
+
+document.getElementById("leadForm").addEventListener("submit", function(e) {
+ e.preventDefault();
+ if (!WHATSAPP_NUMBER) {
+  document.getElementById("hint").textContent = "Форма пока не подключена. Нужно указать номер WhatsApp в коде.";
+  return;
+ }
+ const data = new FormData(this);
+ const message = `Здравствуйте! Заявка с сайта Эксперты кровли.%0AИмя: ${encodeURIComponent(data.get("name"))}%0AТелефон: ${encodeURIComponent(data.get("phone"))}%0AЗадача: ${encodeURIComponent(data.get("task"))}`;
+ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, "_blank");
+});
+</script>
 
 </body>
 </html>
