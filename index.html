@@ -4,577 +4,127 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Эксперты кровли — монтаж, ремонт и строительство</title>
-<meta name="description" content="Монтаж и ремонт кровли, утепление, стропильные системы, каркасные дома. Московская, Калужская, Владимирская, Тверская и Ярославская области.">
-
+<meta name="theme-color" content="#111315">
+<title>Эксперты кровли — строительство, кровля и ремонт</title>
+<meta name="description" content="Кровельные и строительные работы, строительство каркасных домов, ремонт, фасады и утепление. Московская, Калужская, Владимирская, Тверская и Ярославская области.">
 <style>
-:root{
---bg:#101416;
---panel:#1a2023;
---panel2:#222a2e;
---text:#f4f5f5;
---muted:#aeb8bc;
---orange:#ff7138;
---line:#ffffff1c;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:85px}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.7}
-a{text-decoration:none;color:inherit}
-button,input,select,textarea{font:inherit}
-.wrap{width:min(1160px,calc(100% - 34px));margin:auto}
-header{position:sticky;top:0;z-index:20;background:#101416ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.logo{font-size:18px;font-weight:900;letter-spacing:.5px}
-.logo span{color:var(--orange)}
-nav{display:flex;gap:19px;font-size:12px;color:#d4d9db}
-nav a:hover{color:var(--orange)}
-.btn{display:inline-block;background:var(--orange);color:#171717;padding:13px 20px;border:0;border-radius:7px;font-weight:800;cursor:pointer;text-align:center;transition:.2s}
-.btn:hover{background:#ff895b;transform:translateY(-2px)}
-.btn-dark{display:inline-block;border:1px solid #ffffff50;padding:12px 19px;border-radius:7px}
-section{padding:82px 0}
-h1,h2,h3,h4{line-height:1.2}
-h1{font-size:clamp(39px,5.7vw,68px);margin:18px 0}
-h2{font-size:clamp(29px,4vw,43px);margin:12px 0 20px}
-h3{font-size:20px}
-p{color:var(--muted)}
-.tag{color:var(--orange);font-size:11px;text-transform:uppercase;letter-spacing:2px;font-weight:bold}
-.hero{padding:78px 0 65px}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}
-.hero h1 span{color:var(--orange)}
-.hero-photo{width:100%;height:460px;object-fit:cover;border-radius:15px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin:27px 0}
-.hero-points{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px}
-.hero-points strong{display:block;font-size:21px}
-.hero-points small{color:var(--muted)}
-.strip{background:#20272a;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:23px 0}
-.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.strip-item{font-size:13px;color:#e0e5e6}
-.strip-item span{color:var(--orange);font-weight:bold;margin-right:8px}
-.dark{background:#171d20}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;transition:.2s}
-.card:hover{transform:translateY(-4px);border-color:#ff713877}
-.card .num{color:var(--orange);font-size:13px;font-weight:bold}
-.card h3{margin:11px 0}
-.card p{font-size:13px;margin-bottom:0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
-.photo{width:100%;height:390px;object-fit:cover;border-radius:13px}
-.bullets{padding:0;list-style:none}
-.bullets li{padding:10px 0;border-bottom:1px solid var(--line);color:#d5dcde}
-.bullets li:before{content:"✓";color:var(--orange);font-weight:bold;margin-right:12px}
-.materials{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.material{display:flex;gap:17px;background:var(--panel);border-radius:10px;padding:20px;border:1px solid var(--line)}
-.material .icon{font-size:27px}
-.material p{font-size:13px;margin:6px 0 0}
-.banner{background:linear-gradient(110deg,#252d30,#151a1d);border:1px solid var(--line);border-radius:15px;padding:35px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.gallery figure{margin:0;background:var(--panel);border-radius:10px;overflow:hidden}
-.gallery img{width:100%;height:225px;object-fit:cover;display:block}
-.gallery figcaption{padding:13px;font-size:13px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
-.step{padding:21px;background:var(--panel);border-top:2px solid var(--orange);border-radius:9px}
-.step b{color:var(--orange);font-size:13px}
-.step p{font-size:13px}
-.regions{display:flex;flex-wrap:wrap;gap:10px}
-.regions span{border:1px solid #ffffff30;border-radius:6px;padding:10px 15px;font-size:13px}
-.faq details{background:var(--panel);border:1px solid var(--line);border-radius:8px;margin:10px 0;padding:17px 20px}
-.faq summary{cursor:pointer;font-weight:bold}
-.faq details p{font-size:14px}
-form{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:26px}
-label{display:block;font-size:12px;margin:13px 0 5px;color:#dfe4e5}
-input,select,textarea{width:100%;padding:13px;background:#111719;color:#fff;border:1px solid #465156;border-radius:7px}
-textarea{min-height:100px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:1px solid var(--orange)}
-.check{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--muted);margin-top:16px}
-.check input{width:auto;margin-top:4px}
-form .btn{width:100%;margin-top:18px}
-.hint{font-size:11px;color:#aab3b7}
-.calc{background:var(--panel);padding:25px;border:1px solid var(--line);border-radius:12px}
-.calc-result{font-size:14px;color:#fff;background:#111719;padding:15px;border-radius:8px;margin-top:15px}
-footer{padding:40px 0;border-top:1px solid var(--line);font-size:12px;color:#9da7ab}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
-.footer-links{display:grid;gap:8px;color:#bdc5c8}
-.floating{position:fixed;right:18px;bottom:18px;z-index:15;background:#25d366;color:#092b15;border-radius:50px;padding:13px 19px;font-size:13px;font-weight:bold;box-shadow:0 5px 25px #0008}
-.note{font-size:11px;color:#879196}
-@media(max-width:850px){
-nav{display:none}
-.hero-grid,.two{grid-template-columns:1fr}
-.hero-photo{height:300px}
-.cards{grid-template-columns:repeat(2,1fr)}
-.strip-grid{grid-template-columns:repeat(2,1fr)}
-.steps{grid-template-columns:repeat(2,1fr)}
-.footer-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:520px){
-section{padding:57px 0}
-.hero{padding:45px 0}
-.cards,.gallery,.materials{grid-template-columns:1fr}
-.strip-grid{grid-template-columns:1fr 1fr}
-.banner{display:block}
-.banner .btn{margin-top:15px}
-.steps{grid-template-columns:1fr 1fr}
-.footer-grid{grid-template-columns:1fr}
-}
+:root{--bg:#101214;--panel:#191d20;--panel2:#22282c;--text:#f6f7f7;--muted:#aab3b8;--orange:#ff7138;--line:#ffffff20;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Arial,sans-serif}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button,input,select,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 38px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:#101214ed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}.logo{font-size:17px;font-weight:900;letter-spacing:.7px;white-space:nowrap}.logo b{color:var(--orange)}nav{display:flex;gap:19px;color:#d4dadd;font-size:13px}nav a:hover,.footer-links a:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:6px;background:var(--orange);color:#171717;font-weight:800;border:1px solid var(--orange);cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);background:#ff895b}.btn-outline{background:transparent;color:#fff;border-color:#ffffff55}.btn-outline:hover{background:#ffffff12}.tag{color:var(--orange);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero{padding:76px 0 70px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:#ff71380d;filter:blur(50px);right:-180px;top:-150px}.hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:52px}.hero h1{font-size:clamp(40px,5.5vw,70px);line-height:1.04;letter-spacing:-2px;margin:17px 0 22px}.hero h1 span{color:var(--orange)}.lead{font-size:17px;max-width:620px;color:#c0c8cc}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0}.hero-image{height:510px;width:100%;object-fit:cover;border-radius:9px;filter:saturate(.85)}.hero-stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:35px}.stat strong{display:block;font-size:25px}.stat small{color:var(--muted);font-size:12px}.eyebrow-line{display:flex;align-items:center;gap:12px;color:#b9c1c5;font-size:12px;margin-top:24px}.eyebrow-line:before{content:"";width:34px;height:1px;background:var(--orange)}
+.trust{border-block:1px solid var(--line);background:#171b1e;padding:22px 0}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.trust-item{font-size:13px;color:#e3e7e8}.trust-item b{color:var(--orange);margin-right:9px}
+section{padding:88px 0}.section-head{max-width:720px;margin-bottom:34px}.section-head h2,.split h2{font-size:clamp(30px,4vw,47px);line-height:1.12;letter-spacing:-1px;margin:12px 0 17px}.section-head p,.split p{color:var(--muted)}.dark{background:#171b1e}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:25px;min-height:190px;transition:.22s}.card:hover{transform:translateY(-4px);border-color:#ff713877}.card .number{font-size:12px;color:var(--orange);font-weight:800;letter-spacing:1px}.card h3{font-size:20px;margin:13px 0 8px}.card p{font-size:14px;color:var(--muted);margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.split-image{width:100%;height:440px;object-fit:cover;border-radius:8px}.checklist{list-style:none;padding:0;margin:25px 0}.checklist li{padding:11px 0;border-bottom:1px solid var(--line);color:#dce1e3}.checklist li:before{content:"✓";color:var(--orange);font-weight:bold;margin-right:12px}
+.material-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.material{padding:21px;background:var(--panel);border:1px solid var(--line);border-radius:8px}.material .symbol{font-size:25px;color:var(--orange)}.material h3{margin:7px 0}.material p{font-size:13px;color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}.gallery img{width:100%;height:235px;object-fit:cover;transition:transform .35s}.gallery figure:hover img{transform:scale(1.035)}.gallery figcaption{padding:14px;font-size:13px}.demo{display:inline-block;margin-top:5px;color:#ffb18f;font-size:10px;text-transform:uppercase;letter-spacing:1px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.step{background:var(--panel);padding:22px;border-top:2px solid var(--orange);border-radius:7px}.step b{color:var(--orange);font-size:12px}.step h3{margin:12px 0 7px}.step p{font-size:13px;color:var(--muted)}
+.region-list{display:flex;flex-wrap:wrap;gap:10px}.region-list span{padding:10px 15px;border:1px solid #ffffff35;border-radius:5px;font-size:13px}.banner{padding:36px;border:1px solid var(--line);border-radius:9px;background:linear-gradient(110deg,#252c30,#171b1e);display:flex;align-items:center;justify-content:space-between;gap:25px}.banner h2{margin:0 0 8px;font-size:30px}.banner p{margin:0;color:var(--muted)}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:7px;margin:10px 0;padding:17px 20px}.faq summary{cursor:pointer;font-weight:700}.faq details p{font-size:14px;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px;align-items:start}.contact-points{display:grid;gap:16px;margin-top:25px}.contact-point{padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:7px}.contact-point b{display:block;margin-bottom:4px}.contact-point span{font-size:13px;color:var(--muted)}
+form{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:27px}form h3{margin-top:0;font-size:22px}label{display:block;font-size:12px;color:#dce1e3;margin:13px 0 6px}input,select,textarea{width:100%;padding:13px;background:#111518;color:#fff;border:1px solid #465056;border-radius:5px}textarea{min-height:110px;resize:vertical}input:focus,select:focus,textarea:focus{outline:1px solid var(--orange)}.consent{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:11px;margin-top:16px}.consent input{width:auto;margin-top:4px}.form-hint{font-size:11px;color:#aab3b8}
+footer{padding:45px 0 25px;border-top:1px solid var(--line);color:#aab3b8;font-size:12px}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}.footer-links{display:grid;gap:9px}.footer-grid h3{color:#fff;font-size:15px}.copyright{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);font-size:11px}.floating{position:fixed;right:18px;bottom:18px;z-index:15;background:#25d366;color:#082b15;border-radius:50px;padding:13px 19px;font-size:13px;font-weight:800;box-shadow:0 5px 25px #0008}
+@media(max-width:900px){nav{display:none}.hero-grid,.split,.contact-grid{grid-template-columns:1fr}.hero-image{height:360px}.cards{grid-template-columns:repeat(2,1fr)}.trust-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){.wrap{width:min(var(--max),calc(100% - 28px))}.nav{min-height:68px}.nav>.btn{padding:10px 12px;font-size:12px}.logo{font-size:13px}.hero{padding:48px 0}.hero h1{font-size:42px;letter-spacing:-1.3px}.hero-image{height:275px}.hero-stats{gap:18px}.stat strong{font-size:21px}section{padding:60px 0}.cards,.material-grid,.gallery{grid-template-columns:1fr}.trust-grid{gap:13px}.trust-item{font-size:12px}.split-image{height:290px}.steps{grid-template-columns:1fr 1fr}.banner{display:block;padding:25px}.banner .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr}form{padding:19px}}
 </style>
 </head>
-
 <body>
-<header>
-<div class="wrap nav">
-<a href="#" class="logo"><span>ЭК</span> ЭКСПЕРТЫ КРОВЛИ</a>
-<nav>
-<a href="#services">Услуги</a>
-<a href="#materials">Материалы</a>
-<a href="#about">О компании</a>
-<a href="#works">Галерея</a>
-<a href="#faq">Вопросы</a>
-</nav>
-<a href="#application" class="btn">Оставить заявку</a>
-</div>
-</header>
-
+<header><div class="wrap nav">
+<a href="#" class="logo"><b>ЭК</b> ЭКСПЕРТЫ КРОВЛИ</a>
+<nav><a href="#services">Услуги</a><a href="#about">О компании</a><a href="#materials">Материалы</a><a href="#works">Галерея</a><a href="#faq">Вопросы</a></nav>
+<a href="#application" class="btn">Оставить заявку ↗</a>
+</div></header>
 <main>
-
-<section class="hero">
-<div class="wrap hero-grid">
-<div>
-<div class="tag">Кровля • Строительство • Ремонт</div>
-<h1>Создаём надёжную защиту вашего дома <span>на долгие годы</span></h1>
-<p>Монтаж и ремонт кровли, утепление, стропильные системы, каркасные дома и комплексные строительные работы. Помогаем подобрать подходящее решение для вашего объекта.</p>
-<div class="actions">
-<a href="#application" class="btn">Получить консультацию ↗</a>
-<a href="#services" class="btn-dark">Изучить услуги</a>
-</div>
-<div class="hero-points">
-<div><strong>25+ лет</strong><small>опыта в кровельной сфере</small></div>
-<div><strong>5 регионов</strong><small>география работы</small></div>
-<div><strong>Подход</strong><small>к каждому объекту</small></div>
-</div>
-</div>
-<img class="hero-photo" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85" alt="Современный загородный дом">
-</div>
-</section>
-
-<div class="strip">
-<div class="wrap strip-grid">
-<div class="strip-item"><span>01</span> Обсуждение задачи</div>
-<div class="strip-item"><span>02</span> Подбор решения</div>
-<div class="strip-item"><span>03</span> Согласование работ</div>
-<div class="strip-item"><span>04</span> Выполнение по технологии</div>
-</div>
-</div>
-
-<section id="services">
-<div class="wrap">
-<div class="tag">Основные направления</div>
-<h2>Чем мы можем помочь</h2>
-<p>Выполняем различные виды кровельных и строительных работ. Состав работ определяется после изучения объекта и пожеланий заказчика.</p>
+<section class="hero"><div class="wrap hero-grid"><div>
+<div class="tag">Строительство · Кровля · Ремонт</div>
+<h1>Строим и обновляем дома. <span>От идеи до результата.</span></h1>
+<p class="lead">Кровельные и общестроительные работы, каркасные дома, фасады, утепление, ремонт и реконструкция. Помогаем подобрать решение под ваш объект и задачи.</p>
+<div class="hero-actions"><a class="btn" href="#application">Обсудить проект ↗</a><a class="btn btn-outline" href="#services">Наши направления</a></div>
+<div class="hero-stats"><div class="stat"><strong>25+ лет</strong><small>опыта в кровельной сфере</small></div><div class="stat"><strong>5 регионов</strong><small>география обращений</small></div><div class="stat"><strong>Комплексно</strong><small>подход к строительству</small></div></div>
+<div class="eyebrow-line">Решения для частных и загородных объектов</div>
+</div><img class="hero-image" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1500&q=85" alt="Современный загородный дом"></div></section>
+<div class="trust"><div class="wrap trust-grid"><div class="trust-item"><b>01</b> Обсуждаем задачу</div><div class="trust-item"><b>02</b> Подбираем решение</div><div class="trust-item"><b>03</b> Согласовываем условия</div><div class="trust-item"><b>04</b> Выполняем работы</div></div></div>
+<section id="services"><div class="wrap"><div class="section-head"><div class="tag">Наши направления</div><h2>Строительные задачи — в одном месте</h2><p>Работаем с разными типами объектов. Состав и возможность выполнения конкретных работ обсуждаются после знакомства с задачей.</p></div>
 <div class="cards">
-<div class="card"><span class="num">01 / КРОВЛЯ</span><h3>Монтаж новой крыши</h3><p>Устройство кровельной системы на новых домах, дачах, банях и других объектах.</p></div>
-<div class="card"><span class="num">02 / РЕМОНТ</span><h3>Ремонт кровли</h3><p>Обследование проблемных участков, устранение повреждений и восстановление кровельного покрытия.</p></div>
-<div class="card"><span class="num">03 / УТЕПЛЕНИЕ</span><h3>Теплоизоляция крыши</h3><p>Утепление скатов, устройство пароизоляции и гидроизоляции с учётом конструкции.</p></div>
-<div class="card"><span class="num">04 / КОНСТРУКЦИИ</span><h3>Стропильные системы</h3><p>Монтаж деревянных конструкций, обрешётки и подготовка основания под кровлю.</p></div>
-<div class="card"><span class="num">05 / МАТЕРИАЛЫ</span><h3>Замена покрытия</h3><p>Демонтаж старого покрытия и устройство нового кровельного материала.</p></div>
-<div class="card"><span class="num">06 / ВОДОСТОК</span><h3>Водосточные системы</h3><p>Монтаж желобов, труб и элементов организованного отвода дождевой воды.</p></div>
-<div class="card"><span class="num">07 / КАРКАС</span><h3>Каркасные дома</h3><p>Строительные работы с каркасными конструкциями и наружными элементами дома.</p></div>
-<div class="card"><span class="num">08 / ФАСАД</span><h3>Фасадные работы</h3><p>Наружная отделка и работы по защите внешних конструкций здания.</p></div>
-<div class="card"><span class="num">09 / КОМПЛЕКС</span><h3>Другие строительные задачи</h3><p>Обсудим вашу задачу и определим, какие работы можно выполнить на объекте.</p></div>
-</div>
-</div>
-</section>
-
-<section class="dark">
-<div class="wrap two">
-<div>
-<div class="tag">Новая кровля</div>
-<h2>Крыша — важнейшая часть дома</h2>
-<p>Кровельная система защищает здание от осадков, ветра и перепадов температуры. Поэтому важно учитывать не только внешний вид покрытия, но и устройство всех слоёв конструкции.</p>
-<p>При планировании работ обращаем внимание на состояние основания, вентиляцию, гидроизоляцию, утепление, примыкания и водоотведение.</p>
-<ul class="bullets">
-<li>Подбор кровельного покрытия</li>
-<li>Подготовка основания</li>
-<li>Устройство кровельного пирога</li>
-<li>Монтаж доборных элементов</li>
-<li>Проверка узлов и примыканий</li>
-</ul>
-<a href="#application" class="btn">Обсудить монтаж</a>
-</div>
-<img class="photo" src="https://images.unsplash.com/photo-1635424710928-8c4c6f4a8d85?auto=format&fit=crop&w=1200&q=85" alt="Кровля частного дома">
-</div>
-</section>
-
-<section id="materials">
-<div class="wrap">
-<div class="tag">Кровельные покрытия</div>
-<h2>Популярные виды кровли</h2>
-<p>У каждого материала есть свои особенности. Выбор зависит от конструкции крыши, бюджета, архитектуры дома и условий эксплуатации.</p>
-<div class="materials">
-<div class="material"><div class="icon">▰</div><div><h3>Металлочерепица</h3><p>Популярное покрытие для частных домов. Имеет небольшой вес и широкий выбор профилей и цветов.</p></div></div>
-<div class="material"><div class="icon">▤</div><div><h3>Профнастил</h3><p>Практичный профилированный лист для крыш хозяйственных и жилых построек.</p></div></div>
-<div class="material"><div class="icon">◆</div><div><h3>Мягкая кровля</h3><p>Гибкое покрытие, подходящее для многих сложных форм крыш при правильной подготовке основания.</p></div></div>
-<div class="material"><div class="icon">▱</div><div><h3>Фальцевая кровля</h3><p>Металлическое покрытие с фальцевыми соединениями. Подходит для современных архитектурных решений.</p></div></div>
-<div class="material"><div class="icon">⬡</div><div><h3>Натуральная черепица</h3><p>Классический вариант с выразительным внешним видом. Требует расчёта несущей конструкции.</p></div></div>
-<div class="material"><div class="icon">▥</div><div><h3>Другие покрытия</h3><p>Рассмотрим другие материалы с учётом особенностей вашего здания и проекта.</p></div></div>
-</div>
-</div>
-</section>
-
-<section class="dark">
-<div class="wrap two">
-<img class="photo" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=85" alt="Строительство здания">
-<div>
-<div class="tag">Кровельный пирог</div>
-<h2>Важно не только покрытие, но и то, что под ним</h2>
-<p>Правильное устройство кровельного пирога помогает защитить утеплитель и внутренние помещения от влаги и потерь тепла.</p>
-<ul class="bullets">
-<li>Кровельное покрытие</li>
-<li>Обрешётка и контробрешётка</li>
-<li>Гидроизоляционный слой</li>
-<li>Теплоизоляция, если предусмотрена проектом</li>
-<li>Пароизоляция со стороны помещения</li>
-<li>Вентиляционные зазоры и узлы</li>
-</ul>
-<p>Конкретный состав слоёв зависит от типа крыши, конструкции и проектного решения.</p>
-<a href="#application" class="btn">Задать вопрос специалисту</a>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap">
-<div class="tag">Когда необходим ремонт</div>
-<h2>Признаки того, что крыше нужно внимание</h2>
-<div class="cards">
-<div class="card"><h3>Протечки после дождя</h3><p>Вода появляется на потолке, стенах или в подкровельном пространстве.</p></div>
-<div class="card"><h3>Повреждение покрытия</h3><p>Есть трещины, деформация, коррозия или оторванные элементы.</p></div>
-<div class="card"><h3>Проблемы с водостоком</h3><p>Вода переливается через желоба или неправильно отводится от дома.</p></div>
-<div class="card"><h3>Сырость и конденсат</h3><p>В подкровельном пространстве появляется влага или повышенная влажность.</p></div>
-<div class="card"><h3>Потеря тепла</h3><p>В холодный период помещения под крышей недостаточно сохраняют тепло.</p></div>
-<div class="card"><h3>Старая кровля</h3><p>Покрытие долго эксплуатируется и требует проверки состояния.</p></div>
-</div>
-<p>Важно: не стоит самостоятельно выходить на крышу для осмотра, особенно при повреждениях или плохой погоде.</p>
-</div>
-</section>
-
-<section class="dark" id="about">
-<div class="wrap two">
-<div>
-<div class="tag">О компании</div>
-<h2>Ответственный подход к строительству</h2>
-<p>Мы уделяем внимание не только внешнему виду результата, но и технической стороне работ. Перед началом важно разобраться в конструкции, определить объём необходимых работ и согласовать материалы.</p>
-<p>Опыт в кровельной сфере — более 25 лет.</p>
-<p>Работаем с частными заказчиками и владельцами загородных объектов. Возможность и условия выезда обсуждаются индивидуально.</p>
-<h3>Нормативные требования</h3>
-<p>При выполнении работ ориентируемся на применимые ГОСТ, действующие своды правил (СП), проектную документацию и инструкции производителей материалов. Конкретные требования определяются видом и условиями работ.</p>
-</div>
-<img class="photo" src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1200&q=85" alt="Строительные работы">
-</div>
-</section>
-
-<section>
-<div class="wrap">
-<div class="tag">Почему важна подготовка</div>
-<h2>Что учитывается перед началом работ</h2>
-<div class="cards">
-<div class="card"><h3>Состояние конструкции</h3><p>Основание, стропила, обрешётка и доступные для осмотра узлы.</p></div>
-<div class="card"><h3>Геометрия крыши</h3><p>Площадь скатов, уклон, форма, количество ендов и примыканий.</p></div>
-<div class="card"><h3>Материал покрытия</h3><p>Требования к основанию, креплению и комплектующим.</p></div>
-<div class="card"><h3>Вентиляция</h3><p>Организация движения воздуха в предусмотренных конструкцией зонах.</p></div>
-<div class="card"><h3>Водоотведение</h3><p>Желоба, трубы, карнизы и места отвода воды от здания.</p></div>
-<div class="card"><h3>Безопасность</h3><p>Условия доступа, организация работ и меры защиты на объекте.</p></div>
-</div>
-</div>
-</section>
-
-<section id="works" class="dark">
-<div class="wrap">
-<div class="tag">Визуальная галерея</div>
-<h2>Дома, кровли и строительные решения</h2>
-<p>Подборка иллюстраций для знакомства с тематикой работ. Это не фотографии подтверждённых объектов компании.</p>
-<div class="gallery">
-<figure><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=85" alt="Загородный деревянный дом"><figcaption>Загородные дома</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=85" alt="Современный частный дом"><figcaption>Современная архитектура</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Частный дом"><figcaption>Частное домостроение</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=85" alt="Строительная площадка"><figcaption>Строительные объекты</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Интерьер загородного дома"><figcaption>Загородная недвижимость</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Современный дом"><figcaption>Архитектурные решения</figcaption></figure>
-</div>
-<p class="note">Для полноценного портфолио сюда можно добавить фотографии реальных работ, этапов монтажа и готовых объектов.</p>
-</div>
-</section>
-
-<section>
-<div class="wrap">
-<div class="tag">Порядок сотрудничества</div>
-<h2>От первого обращения до результата</h2>
-<div class="steps">
-<div class="step"><b>ЭТАП 01</b><h3>Заявка</h3><p>Вы описываете объект и задачу через форму на сайте.</p></div>
-<div class="step"><b>ЭТАП 02</b><h3>Уточнение</h3><p>Обсуждаем детали, материалы, фотографии и особенности объекта.</p></div>
-<div class="step"><b>ЭТАП 03</b><h3>Расчёт</h3><p>Определяем объём работ, материалы, стоимость и сроки.</p></div>
-<div class="step"><b>ЭТАП 04</b><h3>Согласование</h3><p>Согласовываем условия и порядок выполнения работ.</p></div>
-</div>
-</div>
-</section>
-
-<section class="dark">
-<div class="wrap">
-<div class="tag">Предварительная информация</div>
-<h2>Что влияет на стоимость кровельных работ</h2>
-<p>Стоимость нельзя правильно определить только по одному параметру. Для расчёта важно учитывать несколько факторов.</p>
-<div class="cards">
-<div class="card"><h3>Площадь</h3><p>Общая площадь скатов и конфигурация крыши.</p></div>
-<div class="card"><h3>Сложность</h3><p>Уклон, высота, количество примыканий, ендов и переходов.</p></div>
-<div class="card"><h3>Материалы</h3><p>Тип покрытия, комплектующие и дополнительные элементы.</p></div>
-<div class="card"><h3>Состояние</h3><p>Необходимость демонтажа и восстановления основания.</p></div>
-<div class="card"><h3>Дополнительные работы</h3><p>Утепление, водосток, вентиляция и другие задачи.</p></div>
-<div class="card"><h3>Расположение</h3><p>Населённый пункт и условия доступа к объекту.</p></div>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap two">
-<div>
-<div class="tag">Предварительная оценка</div>
-<h2>Укажите площадь вашей крыши</h2>
-<p>Этот инструмент поможет подготовить информацию об объекте. Он не рассчитывает цену и не заменяет смету специалиста.</p>
-<div class="calc">
-<label>Примерная площадь крыши, м²</label>
-<input id="roofArea" type="number" min="1" max="100000" placeholder="Например, 180">
-<label>Что требуется?</label>
-<select id="roofTask">
-<option>Монтаж новой кровли</option>
-<option>Ремонт кровли</option>
-<option>Замена покрытия</option>
-<option>Утепление</option>
-<option>Стропильная система</option>
-</select>
-<button class="btn" type="button" onclick="prepareEstimate()">Подготовить данные</button>
-<div class="calc-result" id="estimateResult">Укажите площадь, чтобы подготовить информацию для заявки.</div>
-</div>
-</div>
-<img class="photo" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85" alt="Дом с крышей">
-</div>
-</section>
-
-<section class="dark" id="regions">
-<div class="wrap">
-<div class="tag">География работ</div>
-<h2>Регионы обслуживания</h2>
-<p>Принимаем обращения по следующим направлениям. Возможность выезда и условия обсуждаются индивидуально.</p>
-<div class="regions">
-<span>Московская область</span>
-<span>Калужская область</span>
-<span>Владимирская область</span>
-<span>Тверская область</span>
-<span>Ярославская область</span>
-</div>
-</div>
-</section>
-
-<section id="faq">
-<div class="wrap faq">
-<div class="tag">Частые вопросы</div>
-<h2>Ответы на вопросы заказчиков</h2>
-<details><summary>Можно ли заказать только ремонт части крыши?</summary><p>Да, можно обсудить локальный ремонт. Для понимания объёма работ потребуется описание проблемы и, по возможности, фотографии повреждений.</p></details>
-<details><summary>Можно ли заменить старую кровлю?</summary><p>Да. Необходимо оценить состояние старого покрытия и основания, после чего определить последовательность демонтажа и монтажа нового материала.</p></details>
-<details><summary>Вы работаете с металлочерепицей?</summary><p>Да, монтаж металлочерепицы входит в перечень рассматриваемых кровельных работ.</p></details>
-<details><summary>Можно ли утеплить уже готовую крышу?</summary><p>Возможность утепления зависит от конструкции крыши, состояния существующих слоёв и доступа к подкровельному пространству.</p></details>
-<details><summary>Как узнать стоимость работ?</summary><p>Оставьте заявку, укажите населённый пункт, тип крыши и задачу. После уточнения деталей можно обсудить расчёт.</p></details>
-<details><summary>Нужно ли знать площадь крыши?</summary><p>Желательно, но не обязательно. Если площадь неизвестна, укажите это в заявке.</p></details>
-<details><summary>Можно ли отправить фотографии объекта?</summary><p>Да. После отправки заявки в WhatsApp можно дополнительно прикрепить фотографии крыши и проблемных участков.</p></details>
-<details><summary>Вы работаете с частными домами?</summary><p>Да, сайт ориентирован в том числе на владельцев частных домов, дач, бань и других загородных объектов.</p></details>
-<details><summary>Как быстро можно начать работы?</summary><p>Сроки зависят от загрузки, расположения объекта, объёма работ, наличия материалов и погодных условий. Их необходимо согласовать отдельно.</p></details>
-<details><summary>Работаете ли вы по ГОСТ и СП?</summary><p>При выполнении работ учитываются применимые нормативные документы, проектные решения и требования производителей материалов. Конкретные требования зависят от вида работ.</p></details>
-</div>
-</section>
-
-<section class="dark" id="application">
-<div class="wrap two">
-<div>
-<div class="tag">Оставить заявку</div>
-<h2>Расскажите о вашей крыше — обсудим решение</h2>
-<p>Заполните подробную анкету. Мы подготовим сообщение с информацией об объекте, которое откроется в WhatsApp.</p>
-<ul class="bullets">
-<li>Не нужно самостоятельно искать таблицы или прайс-листы.</li>
-<li>Можно указать примерную площадь.</li>
-<li>Можно подробно описать проблему.</li>
-<li>Можно приложить фотографии уже после открытия WhatsApp.</li>
-</ul>
-<div class="banner">
-<div><h3>Есть вопрос по кровле?</h3><p>Оставьте заявку, чтобы обсудить вашу задачу.</p></div>
-<a class="btn" href="#application">Заполнить анкету</a>
-</div>
-</div>
-
-<form id="leadForm">
-<h3>Анкета заказчика</h3>
-
-<label>Ваше имя *</label>
-<input name="client" required placeholder="Как к вам обращаться">
-
-<label>Телефон *</label>
-<input name="phone" type="tel" required placeholder="+7">
-
-<label>Область и населённый пункт *</label>
-<input name="location" required placeholder="Например, Московская область, Одинцово">
-
-<label>Тип объекта</label>
-<select name="building">
-<option>Частный дом</option>
-<option>Каркасный дом</option>
-<option>Дача</option>
-<option>Баня</option>
-<option>Гараж</option>
-<option>Коммерческое здание</option>
-<option>Другое</option>
-</select>
-
-<label>Тип крыши</label>
-<select name="roof">
-<option>Двускатная</option>
-<option>Односкатная</option>
-<option>Вальмовая</option>
-<option>Мансардная</option>
-<option>Плоская</option>
-<option>Сложная форма</option>
-<option>Не знаю</option>
-</select>
-
-<label>Какое покрытие сейчас?</label>
-<select name="material">
-<option>Металлочерепица</option>
-<option>Профнастил</option>
-<option>Мягкая кровля</option>
-<option>Фальцевая кровля</option>
-<option>Шифер</option>
-<option>Другое</option>
-<option>Кровли пока нет</option>
-<option>Не знаю</option>
-</select>
-
-<label>Что необходимо сделать?</label>
-<select name="problem">
-<option>Монтаж новой кровли</option>
-<option>Ремонт протечки</option>
-<option>Полная замена кровли</option>
-<option>Утепление крыши</option>
-<option>Монтаж стропильной системы</option>
-<option>Водосточная система</option>
-<option>Каркасный дом</option>
-<option>Фасадные работы</option>
-<option>Другая задача</option>
-</select>
-
-<label>Площадь крыши, если известна</label>
-<input name="area" type="number" min="0" placeholder="Например, 180 м²">
-
-<label>Количество этажей</label>
-<select name="floors">
-<option>1 этаж</option>
-<option>2 этажа</option>
-<option>3 этажа и более</option>
-<option>Не знаю</option>
-</select>
-
-<label>Когда планируете работы?</label>
-<select name="timing">
-<option>Как можно скорее</option>
-<option>В течение месяца</option>
-<option>В ближайшие 2–3 месяца</option>
-<option>Пока собираю информацию</option>
-</select>
-
-<label>Подробно опишите задачу</label>
-<textarea name="details" placeholder="Что произошло? Какие работы нужны? Есть ли особенности объекта?"></textarea>
-
-<label class="check">
-<input type="checkbox" name="consent" required>
-<span>Согласен на обработку указанных данных для рассмотрения заявки и связи со мной.</span>
-</label>
-
-<button type="submit" class="btn">Отправить заявку в WhatsApp ↗</button>
-<p class="hint">После нажатия откроется WhatsApp с подготовленным сообщением. Для отправки заявки необходимо нажать «Отправить» в самом WhatsApp.</p>
-<p class="hint" id="formHint"></p>
-</form>
-</div>
-</section>
-
+<div class="card"><span class="number">01 / КРОВЛЯ</span><h3>Монтаж и ремонт кровли</h3><p>Устройство новой крыши, ремонт повреждений, замена покрытия и комплектующих.</p></div>
+<div class="card"><span class="number">02 / ДОМА</span><h3>Строительство домов</h3><p>Строительные работы при возведении частных и загородных домов.</p></div>
+<div class="card"><span class="number">03 / КАРКАС</span><h3>Каркасные дома</h3><p>Работы с каркасными конструкциями и наружными элементами здания.</p></div>
+<div class="card"><span class="number">04 / ФАСАД</span><h3>Фасады и утепление</h3><p>Наружная отделка, теплоизоляция и защита внешних конструкций.</p></div>
+<div class="card"><span class="number">05 / РЕМОНТ</span><h3>Реконструкция</h3><p>Обновление существующих зданий, замена отдельных конструкций и ремонт.</p></div>
+<div class="card"><span class="number">06 / КОНСТРУКЦИИ</span><h3>Стропильные системы</h3><p>Монтаж деревянных конструкций, обрешётки и подготовка основания.</p></div>
+<div class="card"><span class="number">07 / УТЕПЛЕНИЕ</span><h3>Теплоизоляция</h3><p>Утепление крыши и других элементов здания с учётом конструкции.</p></div>
+<div class="card"><span class="number">08 / ОТДЕЛКА</span><h3>Отделочные работы</h3><p>Внутренние и наружные отделочные задачи для частных объектов.</p></div>
+<div class="card"><span class="number">09 / ПОД КЛЮЧ</span><h3>Комплексные работы</h3><p>Обсудим несколько этапов строительства и возможность их объединения.</p></div>
+</div></div></section>
+<section class="dark" id="about"><div class="wrap split"><div><div class="tag">О компании</div><h2>Ответственный подход к каждому объекту</h2><p>Для нас важно разобраться в задаче до начала работ: изучить особенности здания, определить необходимый объём, подобрать материалы и согласовать порядок выполнения.</p><p>Опыт в кровельной сфере — более 25 лет. Работаем с частными заказчиками и владельцами загородных объектов.</p><ul class="checklist"><li>Обсуждение задачи и особенностей объекта</li><li>Подбор подходящих материалов и решений</li><li>Согласование состава, стоимости и сроков</li><li>Ориентир на применимые ГОСТ, СП и проектные требования</li></ul><a href="#application" class="btn">Обсудить свой объект ↗</a></div><img class="split-image" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1300&q=85" alt="Строительная площадка"></div></section>
+<section id="materials"><div class="wrap"><div class="section-head"><div class="tag">Материалы и решения</div><h2>Подбираем материалы под задачу</h2><p>Выбор зависит от конструкции, архитектуры, условий эксплуатации и бюджета. Ниже — примеры популярных решений.</p></div><div class="material-grid">
+<div class="material"><div class="symbol">▰</div><h3>Металлочерепица</h3><p>Популярное покрытие для частных домов с большим выбором профилей и цветов.</p></div>
+<div class="material"><div class="symbol">▤</div><h3>Профнастил</h3><p>Профилированный лист для жилых, хозяйственных и коммерческих объектов.</p></div>
+<div class="material"><div class="symbol">◆</div><h3>Мягкая кровля</h3><p>Гибкое покрытие для различных форм крыш при правильной подготовке основания.</p></div>
+<div class="material"><div class="symbol">▱</div><h3>Фальцевая кровля</h3><p>Металлическое покрытие с фальцевыми соединениями.</p></div>
+<div class="material"><div class="symbol">⬡</div><h3>Утеплители</h3><p>Материалы для теплоизоляции с учётом конструкции и проектного решения.</p></div>
+<div class="material"><div class="symbol">⌂</div><h3>Фасадные материалы</h3><p>Варианты наружной отделки и защиты фасада здания.</p></div>
+</div></div></section>
+<section class="dark"><div class="wrap split"><img class="split-image" src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1300&q=85" alt="Современный частный дом"><div><div class="tag">От проекта до выполнения</div><h2>Учитываем не только внешний вид</h2><p>Надёжность здания складывается из правильно подобранных материалов, подготовки основания, соблюдения технологии и внимания к узлам.</p><ul class="checklist"><li>Особенности участка и существующего здания</li><li>Конструктивные решения и геометрия</li><li>Теплоизоляция, вентиляция и защита от влаги</li><li>Безопасность и организация работ</li></ul></div></div></section>
+<section><div class="wrap"><div class="section-head"><div class="tag">Когда стоит обратиться</div><h2>Поможем разобраться с задачей</h2><p>Можно обратиться как с готовым проектом, так и с вопросом, когда пока непонятно, с чего начать.</p></div><div class="cards">
+<div class="card"><h3>Нужна новая крыша</h3><p>Планируете строительство дома, бани, гаража или другого объекта.</p></div>
+<div class="card"><h3>Появилась протечка</h3><p>После дождя или снеготаяния обнаружили влагу и повреждения.</p></div>
+<div class="card"><h3>Нужен ремонт дома</h3><p>Хотите обновить фасад, утеплить здание или заменить элементы конструкции.</p></div>
+<div class="card"><h3>Планируете каркасный дом</h3><p>Хотите обсудить конструкцию, этапы и состав строительных работ.</p></div>
+<div class="card"><h3>Нужна реконструкция</h3><p>Планируете изменить или восстановить существующее здание.</p></div>
+<div class="card"><h3>Нужна консультация</h3><p>Есть фотографии или проект, но требуется обсудить варианты решения.</p></div>
+</div></div></section>
+<section class="dark" id="works"><div class="wrap"><div class="section-head"><div class="tag">Галерея</div><h2>Дома, кровли и строительные решения</h2><p>Иллюстрации для знакомства с направлениями работ. Это демонстрационные изображения, не подтверждённое портфолио компании.</p></div><div class="gallery">
+<figure><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=900&q=85" alt="Деревянный загородный дом"><figcaption>Загородные дома <span class="demo">Демонстрационное фото</span></figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=85" alt="Современный частный дом"><figcaption>Современная архитектура <span class="demo">Демонстрационное фото</span></figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85" alt="Современный дом"><figcaption>Частное домостроение <span class="demo">Демонстрационное фото</span></figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=85" alt="Строительная площадка"><figcaption>Строительные объекты <span class="demo">Демонстрационное фото</span></figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85" alt="Интерьер загородного дома"><figcaption>Интерьеры и отделка <span class="demo">Демонстрационное фото</span></figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Современный дом"><figcaption>Архитектурные решения <span class="demo">Демонстрационное фото</span></figcaption></figure>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><div class="tag">Порядок сотрудничества</div><h2>Понятные этапы работы</h2></div><div class="steps">
+<div class="step"><b>ЭТАП 01</b><h3>Обращение</h3><p>Вы рассказываете о задаче, объекте и желаемом результате.</p></div>
+<div class="step"><b>ЭТАП 02</b><h3>Уточнение</h3><p>Обсуждаем детали, фотографии, проект и особенности объекта.</p></div>
+<div class="step"><b>ЭТАП 03</b><h3>Предложение</h3><p>Уточняем состав работ, материалы, стоимость и возможные сроки.</p></div>
+<div class="step"><b>ЭТАП 04</b><h3>Согласование</h3><p>Фиксируем договорённости и порядок выполнения работ.</p></div>
+</div></div></section>
+<section class="dark" id="regions"><div class="wrap"><div class="section-head"><div class="tag">География работ</div><h2>Работаем по нескольким регионам</h2><p>Оставьте обращение с указанием населённого пункта — возможность выезда и условия обсудим индивидуально.</p></div><div class="region-list"><span>Московская область</span><span>Калужская область</span><span>Владимирская область</span><span>Тверская область</span><span>Ярославская область</span></div></div></section>
+<section id="faq"><div class="wrap faq"><div class="section-head"><div class="tag">Частые вопросы</div><h2>Что обычно спрашивают заказчики</h2></div>
+<details><summary>Вы занимаетесь только кровлей?</summary><p>Нет, также рассматриваем различные строительные задачи: каркасные дома, фасадные работы, утепление, ремонт и реконструкцию. Состав работ уточняется индивидуально.</p></details>
+<details><summary>Можно ли обратиться только за частью работ?</summary><p>Да, можно описать отдельную задачу — например, ремонт крыши, утепление или замену покрытия.</p></details>
+<details><summary>Можно ли отправить фотографии объекта?</summary><p>Да. После открытия WhatsApp можно прикрепить фотографии, проект или другие материалы.</p></details>
+<details><summary>Как узнать стоимость?</summary><p>Оставьте заявку с описанием объекта и задачи. После уточнения деталей можно обсудить объём работ и стоимость.</p></details>
+<details><summary>Работаете ли вы по ГОСТ и СП?</summary><p>При выполнении работ учитываются применимые нормативные документы, проектные решения и инструкции производителей. Конкретные требования зависят от вида работ.</p></details>
+<details><summary>В каких регионах можно оставить заявку?</summary><p>Московская, Калужская, Владимирская, Тверская и Ярославская области. Возможность выезда согласовывается отдельно.</p></details>
+<details><summary>Как быстро можно начать?</summary><p>Сроки зависят от загрузки, расположения объекта, объёма работ, материалов и погодных условий. Их согласовывают после обсуждения задачи.</p></details>
+</div></section>
+<section class="dark" id="application"><div class="wrap contact-grid"><div><div class="tag">Связаться с нами</div><h2 style="font-size:clamp(32px,4vw,48px);line-height:1.12">Расскажите, что нужно построить или отремонтировать</h2><p style="color:var(--muted)">Заполните короткую анкету. WhatsApp откроется с подготовленным сообщением — останется проверить его и нажать «Отправить».</p><div class="contact-points"><div class="contact-point"><b>Комплексные строительные задачи</b><span>Кровля, дома, фасады, утепление, ремонт и реконструкция.</span></div><div class="contact-point"><b>Пять регионов</b><span>Московская, Калужская, Владимирская, Тверская и Ярославская области.</span></div><div class="contact-point"><b>Фотографии и проекты</b><span>Их можно добавить в переписку после открытия WhatsApp.</span></div></div></div>
+<form id="leadForm"><h3>Заявка на консультацию</h3>
+<label>Ваше имя *</label><input name="client" required placeholder="Как к вам обращаться">
+<label>Телефон *</label><input name="phone" type="tel" required placeholder="+7">
+<label>Область и населённый пункт *</label><input name="location" required placeholder="Например, Московская область, Одинцово">
+<label>Тип объекта</label><select name="building"><option>Частный дом</option><option>Каркасный дом</option><option>Дача</option><option>Баня</option><option>Гараж</option><option>Коммерческое здание</option><option>Другое</option></select>
+<label>Какое направление интересует?</label><select name="work"><option>Монтаж или ремонт кровли</option><option>Строительство дома</option><option>Каркасный дом</option><option>Фасадные работы</option><option>Утепление</option><option>Ремонт или реконструкция</option><option>Отделочные работы</option><option>Комплексное строительство</option><option>Другая задача</option></select>
+<label>Когда планируете работы?</label><select name="timing"><option>Как можно скорее</option><option>В течение месяца</option><option>В ближайшие 2–3 месяца</option><option>Пока собираю информацию</option></select>
+<label>Опишите задачу</label><textarea name="details" placeholder="Что нужно сделать? Укажите размеры, особенности и пожелания, если знаете."></textarea>
+<label class="consent"><input type="checkbox" name="consent" required><span>Согласен на обработку указанных данных для рассмотрения заявки и связи со мной.</span></label>
+<button type="submit" class="btn" style="width:100%;margin-top:18px">Подготовить заявку в WhatsApp ↗</button>
+<p class="form-hint">Сообщение откроется в WhatsApp. Заявка будет отправлена только после вашего подтверждения в мессенджере. Фотографии можно прикрепить там же.</p><p class="form-hint" id="formHint"></p>
+</form></div></section>
+<section><div class="wrap"><div class="banner"><div><div class="tag">Есть строительная задача?</div><h2>Давайте обсудим ваш объект</h2><p>Опишите задачу — вместе определим дальнейшие шаги.</p></div><a class="btn" href="#application">Оставить заявку ↗</a></div></div></section>
 </main>
-
-<footer>
-<div class="wrap footer-grid">
-<div>
-<div class="logo"><span>ЭК</span> ЭКСПЕРТЫ КРОВЛИ</div>
-<p>Кровельные и строительные работы. Монтаж, ремонт, утепление и комплексные решения для частных объектов.</p>
-<p>Опыт в кровельной сфере — более 25 лет.</p>
-</div>
-<div>
-<h3>Разделы</h3>
-<div class="footer-links">
-<a href="#services">Услуги</a>
-<a href="#materials">Материалы</a>
-<a href="#works">Галерея</a>
-<a href="#faq">Вопросы</a>
-</div>
-</div>
-<div>
-<h3>Связь</h3>
-<div class="footer-links">
-<a href="#application">Оставить заявку</a>
-<a href="https://wa.me/79152053471">WhatsApp</a>
-</div>
-</div>
-</div>
-<div class="wrap"><p class="note">© <span id="year"></span> Эксперты кровли. Информация на сайте носит ознакомительный характер. Состав, стоимость и сроки работ согласовываются индивидуально.</p></div>
-</footer>
-
+<footer><div class="wrap"><div class="footer-grid"><div><div class="logo"><b>ЭК</b> ЭКСПЕРТЫ КРОВЛИ</div><p>Кровельные и строительные работы: строительство домов, монтаж и ремонт кровли, фасады, утепление и реконструкция.</p><p>Опыт в кровельной сфере — более 25 лет.</p></div><div><h3>Разделы</h3><div class="footer-links"><a href="#services">Услуги</a><a href="#about">О компании</a><a href="#works">Галерея</a><a href="#faq">Вопросы</a></div></div><div><h3>Связь</h3><div class="footer-links"><a href="#application">Оставить заявку</a><a href="https://wa.me/79152053471" target="_blank" rel="noopener">WhatsApp</a></div></div></div><div class="copyright">© <span id="year"></span> Эксперты кровли. Состав, стоимость и сроки работ согласовываются индивидуально. Изображения в галерее являются демонстрационными.</div></div></footer>
 <a class="floating" href="https://wa.me/79152053471" target="_blank" rel="noopener">WhatsApp ↗</a>
-
 <script>
-const WHATSAPP_NUMBER = "79152053471";
-
-document.getElementById("year").textContent = new Date().getFullYear();
-
-document.getElementById("leadForm").addEventListener("submit", function(e) {
-  e.preventDefault();
-
-  const form = new FormData(this);
-  const data = Object.fromEntries(form.entries());
-
-  const message =
-    "НОВАЯ ЗАЯВКА С САЙТА «ЭКСПЕРТЫ КРОВЛИ»\n\n" +
-    "Имя: " + data.client + "\n" +
-    "Телефон: " + data.phone + "\n" +
-    "Адрес объекта: " + data.location + "\n" +
-    "Тип объекта: " + data.building + "\n" +
-    "Тип крыши: " + data.roof + "\n" +
-    "Покрытие: " + data.material + "\n" +
-    "Задача: " + data.problem + "\n" +
-    "Площадь: " + (data.area || "Не указана") + "\n" +
-    "Этажность: " + data.floors + "\n" +
-    "Сроки: " + data.timing + "\n" +
-    "Подробности: " + (data.details || "Не указаны");
-
-  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
-
-  window.location.href = url;
+const WHATSAPP_NUMBER="79152053471";
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("leadForm").addEventListener("submit",function(e){
+ e.preventDefault();const d=Object.fromEntries(new FormData(this).entries());
+ const message="НОВАЯ ЗАЯВКА С САЙТА «ЭКСПЕРТЫ КРОВЛИ»\n\n"+
+ "Имя: "+d.client+"\nТелефон: "+d.phone+"\nНаселённый пункт: "+d.location+
+ "\nТип объекта: "+d.building+"\nНаправление: "+d.work+"\nСроки: "+d.timing+
+ "\nОписание: "+(d.details||"Не указано");
+ const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
+ window.open(url,"_blank","noopener");
 });
-
-function prepareEstimate(){
-  const area = Number(document.getElementById("roofArea").value);
-  const task = document.getElementById("roofTask").value;
-  const result = document.getElementById("estimateResult");
-
-  if(!area || area < 1){
-    result.textContent = "Пожалуйста, укажите площадь крыши в квадратных метрах.";
-    return;
-  }
-
-  result.textContent = "Площадь: " + area + " м². Задача: " + task + ". Чтобы обсудить стоимость, заполните заявку ниже.";
-  document.getElementById("application").scrollIntoView({behavior:"smooth"});
-}
 </script>
 </body>
 </html>
